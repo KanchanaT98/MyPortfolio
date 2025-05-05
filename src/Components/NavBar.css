@@ -12,13 +12,14 @@ body{
 
 .Head-Title{
     font-size: 42px;
+    
 }
 .navbar{
     display: flex;
     align-items: center;
     justify-content: space-between;
     position: absolute;
-    width: 95%;
+    width: 85%;
     justify-self: center;
     top: 30px;
 }
@@ -29,7 +30,6 @@ body{
     justify-content: space-between;
     gap: 50px;
     font-size: 17px;
-    
 }
 
 

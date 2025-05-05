@@ -1,4 +1,4 @@
-import React, { useRef, useState } from "react";
+import { useRef, useState } from "react";
 import './NavBar.css';
 import underline from "../assets/underline.png"
 import AnchorLink from "react-anchor-link-smooth-scroll";
