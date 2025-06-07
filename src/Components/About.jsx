@@ -18,7 +18,7 @@ const About = () => {
                             supportive team member who’s self-motivated to solve problems and complete any task with absolute commitment.
                             Seeking Opportunities in Software Engineering to contribute to the industry and improve myself to be the best.
                         </p>
-                        <p>Currently working as an Software Developer Intern at <span>NovusTech Transact Lanka (Pvt) Ltd, Bambalapitiya, Sri Lanka</span></p>
+                        <p>Currently working as a Trainee Software Developer at <span>Naturub Group Of Companies, Panadura, Sri Lanka</span></p>
                     </div>
                     <div className="skills">
                         <div className='skill'><p>React JS</p><hr style={{width: "70%"}}/></div>
