@@ -18,11 +18,11 @@ const About = () => {
                             supportive team member who’s self-motivated to solve problems and complete any task with absolute commitment.
                             Seeking Opportunities in Software Engineering to contribute to the industry and improve myself to be the best.
                         </p>
-                        <p>Currently working as a Trainee Software Developer at <span>Naturub Group Of Companies, Panadura, Sri Lanka</span></p>
+                        <p>Currently working as a Associate Software Engineer at <span>Naturub Exports International (Pvt) Ltd, Panadura, Sri Lanka</span></p>
                     </div>
                     <div className="skills">
                         <div className='skill'><p>React JS</p><hr style={{width: "70%"}}/></div>
-                        <div className='skill'><p>Spring Boot</p><hr style={{width: "60%"}}/></div>
+                        <div className='skill'><p>C#</p><hr style={{width: "60%"}}/></div>
                         <div className='skill'><p>MySQL</p><hr style={{width: "50%"}}/></div>
                         <div className='skill'><p>Agile</p><hr style={{width: "70%"}}/></div>
                     </div>
