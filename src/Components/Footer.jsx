@@ -6,7 +6,7 @@ const Footer = () => {
         <div className='footer'>
             <hr/>
             <div className='Footer-container'>
-                <p>© 2025 Kanchana Thennakoon. Alright Reserved.</p>
+                <p>© 2026 Kanchana Thennakoon. All Rights Reserved.</p>
             </div>
         </div>
     )

@@ -14,17 +14,23 @@ const About = () => {
                 </div>
                 <div className="right">
                     <div className="para">
-                        <p>A hardworking, responsible, and dedicated student in the fields of Computer Science and Statistics. A reliable and
-                            supportive team member who’s self-motivated to solve problems and complete any task with absolute commitment.
-                            Seeking Opportunities in Software Engineering to contribute to the industry and improve myself to be the best.
+                        <p>A full-stack software engineer who builds enterprise web systems end to end — from React JS and Material-UI
+                            interfaces to .NET Core services designed on CLEAN architecture, backed by MSSQL, RabbitMQ and Redis.
+                            A reliable and supportive team member who’s self-motivated to solve problems and complete any task with
+                            absolute commitment.
                         </p>
-                        <p>Currently working as a Associate Software Engineer at <span>Naturub Exports International (Pvt) Ltd, Panadura, Sri Lanka</span></p>
+                        <p>Currently working as an Associate Software Engineer at <span>Naturub Exports International (Pvt) Ltd, Panadura, Sri Lanka</span>,
+                            where I build Enterprise Web Systems, RESTful APIs and debugging, and ship them through
+                            Azure Pipelines.</p>
+                        <p>B.Sc.(Hons) in Applied Sciences — <span>University of Peradeniya</span> &nbsp;|&nbsp; Reading for an
+                            M.Sc. in Artificial Intelligence — <span>University of Moratuwa</span> (expected Jan. 2027)</p>
                     </div>
                     <div className="skills">
-                        <div className='skill'><p>React JS</p><hr style={{width: "70%"}}/></div>
-                        <div className='skill'><p>C#</p><hr style={{width: "60%"}}/></div>
-                        <div className='skill'><p>MySQL</p><hr style={{width: "50%"}}/></div>
-                        <div className='skill'><p>Agile</p><hr style={{width: "70%"}}/></div>
+                        <div className='skill'><p>React JS</p><hr style={{width: "80%"}}/></div>
+                        <div className='skill'><p>C# / .NET Core</p><hr style={{width: "80%"}}/></div>
+                        <div className='skill'><p>MSSQL</p><hr style={{width: "70%"}}/></div>
+                        <div className='skill'><p>Azure DevOps</p><hr style={{width: "60%"}}/></div>
+                        <div className='skill'><p>Java / Spring Boot</p><hr style={{width: "55%"}}/></div>
                     </div>
                 </div>
             </div>

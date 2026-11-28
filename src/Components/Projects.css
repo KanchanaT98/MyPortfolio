@@ -22,27 +22,79 @@
 
 .myProjects-array{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 20px; 
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    width: 100%;
     margin-bottom: 20px;
     margin-top: 20px;
 }
 
-.myProjects-array img{
-    width: 290px;
-    height: 200px;
-    border-radius: 10px;
-    cursor: pointer;
+.project-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 12px;
     box-sizing: border-box;
     border: solid #777709 1px;
+    background: rgba(255, 255, 255, 0.03);
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-.myProjects-array img:hover{
-    transform: scale(1.05);
+.project-card:hover{
+    transform: scale(1.03);
+    border: 1px solid #cfcf23;
     transition: 0.3s;
-    border: 3px solid #cfcf23;
+}
+
+.project-card img,
+.project-card-fallback{
+    width: 100%;
+    height: 170px;
     border-radius: 10px;
-    transition: 0.3s;
+    object-fit: cover;
+    box-sizing: border-box;
+}
+
+.project-card-fallback{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(267deg, #3b6621 0.36%, #ebf57e 102.0%);
+}
+
+.project-card-fallback span{
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: rgba(0, 0, 0, 0.75);
+}
+
+.project-card h3{
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.project-card-desc{
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 22px;
+    margin: 0;
+    color: #d6d6d6;
+}
+
+.project-card-stack{
+    font-size: 13px;
+    font-weight: 400;
+    margin: 0;
+    margin-top: auto;
+    padding-top: 6px;
+    background: linear-gradient(267deg, #3b6621 0.36%, #ebf57e 102.0%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
 .myProject-button{
@@ -55,7 +107,7 @@
     border-radius: 50px;
     cursor: pointer;
     transition: 0.2s;
-    
+
 }
 
 .myProject-button p{
@@ -73,101 +125,45 @@
 @media(max-width:768px){
 
     #myProjects{
-        display: flex;
-        flex-direction: column;
-        margin-top: 200px;
-        align-items: center;
-        justify-content: center;
-        gap: 80px;
-        margin: 180px 100px;
-    
+        gap: 60px;
+        margin: 180px 50px;
     }
 
     #myProjects h1{
         font-size: 40px;
-        font-weight: 500;
-        background: linear-gradient(267deg, #3b6621 0.36%, #ebf57e 102.0%);
-        background-clip: text;
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        text-align: center;
     }
 
     .myProjects-array{
-        display: grid;
         grid-template-columns: 1fr;
-        gap: 100px; 
-        margin-bottom: 20px;
-        margin-top: 20px;
+        gap: 40px;
     }
 
-    .myProjects-array img{
-        width: 390px;
-        height: 300px;
-        border-radius: 10px;
-        cursor: pointer;
-        box-sizing: border-box;
-        border: solid #777709 2px;
+    .project-card img,
+    .project-card-fallback{
+        height: 220px;
     }
 }
 
 @media(max-width:430px){
 
-    .myProjects-array{
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 100px; 
-        margin-bottom: 20px;
-        margin-top: 20px;
+    #myProjects{
+        margin: 180px 30px;
     }
 
-    .myProjects-array img{
-        width: 330px;
-        height: 250px;
-        border-radius: 10px;
-        cursor: pointer;
-        box-sizing: border-box;
-        border: solid #777709 2px;
+    .project-card img,
+    .project-card-fallback{
+        height: 190px;
     }
 }
 
 @media(max-width:360px){
 
     #myProjects{
-        display: flex;
-        flex-direction: column;
-        margin-top: 200px;
-        align-items: center;
-        justify-content: center;
-        gap: 80px;
-        margin: 180px 100px;
-    
+        margin: 180px 20px;
     }
 
-    #myProjects h1{
-        font-size: 40px;
-        font-weight: 500;
-        background: linear-gradient(267deg, #3b6621 0.36%, #ebf57e 102.0%);
-        background-clip: text;
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        text-align: center;
-    }
-
-    .myProjects-array{
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 100px; 
-        margin-bottom: 20px;
-        margin-top: 20px;
-    }
-
-    .myProjects-array img{
-        width: 300px;
-        height: 250px;
-        border-radius: 10px;
-        cursor: pointer;
-        box-sizing: border-box;
-        border: solid #777709 2px;
+    .project-card img,
+    .project-card-fallback{
+        height: 170px;
     }
 }
